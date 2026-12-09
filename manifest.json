@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "框选识别二维码",
+  "version": "1.0.0",
+  "description": "在当前网页框选区域，识别其中的二维码并打开网址或复制文本。",
+  "permissions": ["activeTab", "scripting"],
+  "action": {"default_title": "框选识别二维码"},
+  "icons": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},
+  "commands": {"_execute_action": {"suggested_key": {"default":"Alt+Shift+Q","mac":"Alt+Shift+Q"}}},
+  "background": {"service_worker":"background.js"}
+}

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>纸艺工作坊｜活动资料</title>
+  <style>
+    :root {
+      color-scheme: light;
+      color: #263d31;
+      background: #f8f7f0;
+      font-family: system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header, footer { border-block-end: 1px solid #d9ddd0; }
+    .bar, main { max-width: 1120px; margin-inline: auto; }
+    .bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+    .site-name { display: flex; align-items: center; gap: 12px; font-weight: 750; }
+    .site-mark { width: 22px; height: 22px; background: #45634d; border-radius: 2px 11px 2px 11px; }
+    a { color: #40604b; text-underline-offset: 4px; }
+    main { padding-block: 34px 46px; }
+    .event-date { margin: 0 0 12px; color: #536a53; font-size: 15px; }
+    h1 { margin: 0; font-size: 52px; font-weight: 750; letter-spacing: -.045em; line-height: 1.2; }
+    .columns { display: grid; grid-template-columns: 1fr 532px; gap: 76px; margin-top: 24px; }
+    h2 { font-size: 22px; margin: 0 0 14px; }
+    .intro { margin: 0; font-size: 17px; line-height: 1.9; color: #46604f; }
+    .schedule { margin: 32px 0 0; padding: 0; list-style: none; border-block-start: 1px solid #d9ddd0; }
+    .schedule li { display: flex; align-items: center; gap: 20px; padding: 15px 0; border-block-end: 1px solid #d9ddd0; }
+    .schedule time { font-variant-numeric: tabular-nums; color: #58705a; }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    figure {
+      display: grid;
+      justify-items: center;
+      margin: 0;
+      padding: 12px;
+      border: 1px solid #d9ddd0;
+      border-radius: 12px;
+      background: white;
+    }
+    img { display: block; width: 152px; height: 152px; }
+    figcaption { margin-top: 7px; font-size: 15px; font-weight: 650; }
+    footer { border-block-start: 1px solid #d9ddd0; border-block-end: 0; }
+    footer .bar { min-height: 58px; color: #536a53; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <span class="site-name"><span class="site-mark" aria-hidden="true"></span>纸艺工作坊</span>
+      <a href="#materials">活动资料</a>
+    </div>
+  </header>
+  <main>
+    <p class="event-date"><time datetime="2026-06-20">6 月 20 日</time> · 周六下午</p>
+    <h1>折一座纸上花园</h1>
+    <div class="columns">
+      <section aria-labelledby="about">
+        <h2 id="about">关于工作坊</h2>
+        <p class="intro">从一张纸出发，练习折叠、剪裁与拼接，做出可以带走的立体花园。现场备有彩纸和工具，初学者也可以参加。</p>
+        <ol class="schedule" aria-label="活动流程">
+          <li><time datetime="14:00">14:00</time>签到与领取材料</li>
+          <li><time datetime="14:15">14:15</time>认识基础折法</li>
+          <li><time datetime="15:00">15:00</time>制作立体纸花</li>
+        </ol>
+      </section>
+      <section id="materials" aria-labelledby="materials-title">
+        <h2 id="materials-title">现场资料</h2>
+        <div class="cards">
+          <figure>
+            <img src="/download.png" alt="纸花模板下载二维码" width="152" height="152">
+            <figcaption>纸花模板</figcaption>
+          </figure>
+          <figure>
+            <img src="/wifi.png" alt="现场 Wi-Fi 密码二维码" width="152" height="152">
+            <figcaption>现场 Wi-Fi</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="bar"><span>活动地点 · 会议室 A-302</span></div>
+  </footer>
+</body>
+</html>

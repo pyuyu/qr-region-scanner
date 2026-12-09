@@ -1,0 +1,18 @@
+{
+  "name": "qr-region-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/decode.test.js",
+    "test:e2e": "node --test test/browser.test.js"
+  },
+  "devDependencies": {
+    "playwright": "1.61.1",
+    "qrcode": "1.5.4"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pyuyu/qr-region-scanner.git"
+  }
+}
